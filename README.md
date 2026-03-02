@@ -33,12 +33,12 @@ make vulnerable   # vulnerable client + server
 
 | # | Document | What It Covers |
 |---|----------|----------------|
-| 01 | [Architecture & System Design](01-architecture.md) | Project goals, topology diagrams, directory structure, build variants, data flow overview, relationship to real IKEv2 |
-| 02 | [Protocol Specification](02-protocol-specification.md) | Wire format of all three messages (byte-by-byte), state machines for client/server/proxy, packet sizes, what was omitted and why |
-| 03 | [Cryptographic Internals](03-crypto-internals.md) | X25519 key exchange, SHA-256 hashing, HMAC-SHA256 in three roles (KDF, key expansion, authentication), CSPRNG, complete key schedule walkthrough, transcript hashing mechanism, constant-time comparison |
-| 04 | [The Downgrade Attack & Defense](04-attack-and-defense.md) | Threat model, step-by-step attack in vulnerable mode, step-by-step defense in secure mode, visual comparison of what gets authenticated, the three test scenarios, real-world context (FREAK, Logjam, POODLE), FAQ on attack limitations |
-| 05 | [Code Walkthrough](05-code-walkthrough.md) | Line-by-line explanation of every module — packed structs, bitmask operations, OpenSSL EVP API patterns, buffer management, bounds checking, POSIX socket programming, byte-order conversion, conditional compilation, Makefile mechanics |
-| 06 | [IKEv2 Comparison](06-ikev2-comparison.md) | Side-by-side mapping of every Mini-IKE-TB concept to its RFC 7296 origin — SA negotiation, KE payloads, SKEYSEED, prf+, AUTH computation, hybrid extensions, what TLS 1.3 does differently |
+| 01 | [Architecture & System Design](docs/01-architecture.md) | Project goals, topology diagrams, directory structure, build variants, data flow overview, relationship to real IKEv2 |
+| 02 | [Protocol Specification](docs/02-protocol-specification.md) | Wire format of all three messages (byte-by-byte), state machines for client/server/proxy, packet sizes, what was omitted and why |
+| 03 | [Cryptographic Internals](docs/03-crypto-internals.md) | X25519 key exchange, SHA-256 hashing, HMAC-SHA256 in three roles (KDF, key expansion, authentication), CSPRNG, complete key schedule walkthrough, transcript hashing mechanism, constant-time comparison |
+| 04 | [The Downgrade Attack & Defense](docs/04-attack-and-defense.md) | Threat model, step-by-step attack in vulnerable mode, step-by-step defense in secure mode, visual comparison of what gets authenticated, the three test scenarios, real-world context (FREAK, Logjam, POODLE), FAQ on attack limitations |
+| 05 | [Code Walkthrough](docs/05-code-walkthrough.md) | Line-by-line explanation of every module — packed structs, bitmask operations, OpenSSL EVP API patterns, buffer management, bounds checking, POSIX socket programming, byte-order conversion, conditional compilation, Makefile mechanics |
+| 06 | [IKEv2 Comparison](docs/06-ikev2-comparison.md) | Side-by-side mapping of every Mini-IKE-TB concept to its RFC 7296 origin — SA negotiation, KE payloads, SKEYSEED, prf+, AUTH computation, hybrid extensions, what TLS 1.3 does differently |
 
 ---
 
